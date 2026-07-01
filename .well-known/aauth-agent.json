@@ -1,0 +1,6 @@
+{
+  "issuer": "https://agowda-widefield.github.io",
+  "jwks_uri": "https://agowda-widefield.github.io/.well-known/jwks.json",
+  "client_name": "agowda-widefield",
+  "logo_uri": "https://avatars.githubusercontent.com/u/293963164?v=4"
+}

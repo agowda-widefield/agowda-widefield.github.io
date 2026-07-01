@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "8_6bAeRLOp3On_J6WPejbaNgX9Je1Y7O3Yky0uXwrKI",
+      "y": "FRPOSGavyValga6GQvX5LZa6lYPyDDo0ey3TealN_nk",
+      "kid": "2026-07-01_b3c",
+      "use": "sig",
+      "alg": "ES256",
+      "aauth": {
+        "device": "akshays-macbook-pro",
+        "created": "2026-07-01"
+      }
+    }
+  ]
+}
